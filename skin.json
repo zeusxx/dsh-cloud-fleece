@@ -1,0 +1,34 @@
+{
+  "$schema": "https://schemas.linxin666.org/dsh-skin/v2.json",
+  "skinManifestVersion": 2,
+  "id": "cloud-fleece",
+  "name": "云绒",
+  "nameEn": "Cloud Fleece",
+  "version": "1.0.0",
+  "author": "zeusxx",
+  "tagline": "奶白晴空与蓝紫星夜，四幕黏土小剧场",
+  "description": "浅色时，她趴在袖口打盹，开始对话后在侧栏揉揉眼睛。深色时，她抱着星星等你，再把星星放在云垫上，托着脸听你说。会话列表占满侧栏时，公仔自动收起。",
+  "tags": [
+    "cream",
+    "sky-blue",
+    "iris",
+    "typography",
+    "light",
+    "dark"
+  ],
+  "accent": "#49649f",
+  "order": 10,
+  "license": "MIT",
+  "attribution": "Styles based on Ink & Celadon by zeusxx and OnePage by 一页清 (ivaneye), MIT. https://github.com/ivaneye/OnePage · AI-generated artwork. See THIRD-PARTY-NOTICES.md.",
+  "preview": {
+    "light": "preview/light.png",
+    "dark": "preview/dark.png"
+  },
+  "contributes": {
+    "stylesheet": "skin.css",
+    "patches": "patches.css"
+  },
+  "sourceUrl": "https://github.com/zeusxx/dsh-cloud-fleece",
+  "licenseUrl": "https://github.com/zeusxx/dsh-cloud-fleece/blob/main/LICENSE",
+  "noticeUrl": "https://github.com/zeusxx/dsh-cloud-fleece/blob/main/THIRD-PARTY-NOTICES.md"
+}
