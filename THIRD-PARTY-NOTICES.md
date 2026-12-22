@@ -6,11 +6,26 @@
 
 Cloud Fleece builds on [Ink & Celadon 1.0.1](https://github.com/zeusxx/dsh-ink-celadon) by zeusxx with new palettes and decorative details. The styles and documentation use the [MIT license](LICENSE).
 
-## 插画 · Artwork
+## 角色与插画 · Character and artwork
 
-assets 目录中的四幅黏土风插画以提供的角色参考图为基础，使用 AI 生成，随主题和预览一同提供。未附原始参考图片或字体文件。样式的 MIT 许可不授予第三方角色、商标或标识的权利。本项目由爱好者独立维护，与 DeepSeek、Meta 和上游作者没有隶属关系，也未获其背书。
+**角色设计归 ZipZipPipe。** Llama 娘是 ZipZipPipe 在[《AI娘化》](https://www.pixiv.net/artworks/148186519)中创作的 Meta Llama 非官方拟人形象。原作者要求**标注作者，不可商用**，并在[《“亿万”身家的她们》](https://www.bilibili.com/video/BV1bARXBYEZz/)中说明可再创作。使用或分享含这些插画的主题和预览时，请保留 ZipZipPipe 的署名与出处，限非商业用途。
 
-The four clay-style illustrations under assets were AI-generated from character references for use with the theme and its previews. Original reference images and fonts are not included. The MIT license for the styles does not grant rights to third-party characters, trademarks or logos. This independent community project is not affiliated with or endorsed by DeepSeek, Meta or the upstream authors.
+**ZipZipPipe** designed Llama-chan (Llama 娘), a fan personification of Meta Llama, for [AI娘化](https://www.pixiv.net/artworks/148186519). The creator requires **attribution and non-commercial use** and has [welcomed derivative works](https://www.bilibili.com/video/BV1bARXBYEZz/). Keep ZipZipPipe's credit and the source link when sharing the illustrated theme or previews.
+
+zeusxx 参考该角色设计，使用 OpenAI 图像生成工具创作了以下四幅黏土风插画。未附原始立绘或字体文件。
+
+The following four clay illustrations are adaptations by zeusxx using OpenAI image generation. The original portrait and font files are not included.
+
+| 文件 · File | 场景 · Scene |
+| --- | --- |
+| `assets/doze.png` | 浅色欢迎页 · A quiet nap |
+| `assets/welcome-morning.png` | 浅色对话侧栏 · Waking up |
+| `assets/hold-star.png` | 深色欢迎页 · Waiting with a star |
+| `assets/listen.png` | 深色对话侧栏 · Listening to you |
+
+样式和文档的 MIT 许可不覆盖角色、插画及第三方商标和标识。云绒是非官方同人作品，与 ZipZipPipe、Meta 和 DeepSeek 均无隶属关系，也未获其背书。
+
+The MIT license for styles and documentation excludes the character, illustrations and third-party marks. This independent fan project is not affiliated with or endorsed by ZipZipPipe, Meta or DeepSeek.
 
 ## 上游来源 · Upstream credits
 

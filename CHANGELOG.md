@@ -1,5 +1,11 @@
 # 云绒 · Cloud Fleece
 
+## 1.0.1 · 2026-12-22
+
+补充 Llama 娘原作者 ZipZipPipe 的署名、[《AI娘化》原作链接](https://www.pixiv.net/artworks/148186519)和四幅插画的使用条件。插画须署名、不可商用。MIT 许可仅适用于样式和文档。界面、插画与预览图均未改动。
+
+Added the original character credit for ZipZipPipe and the attribution and non-commercial terms for the four illustrations. MIT covers styles and documentation only. The styles, artwork and screenshots are unchanged.
+
 ## 1.0.0 · 2026-12-21
 
 首个公开版本。
